@@ -27,7 +27,7 @@ There are no test or lint commands configured.
 
 **Electron security:** The app runs with `contextIsolation: true`, `nodeIntegration: false`, and `sandbox: true`.
 
-**Tech stack:** React 19, TypeScript, Vite 6, Tailwind CSS 4, Recharts, React Router (HashRouter), react-hot-toast, react-idle-timer, dayjs, bcryptjs, lovefield, lucide-react.
+**Tech stack:** React 19, TypeScript, Vite 8, Tailwind CSS 4, Recharts, React Router (HashRouter), react-hot-toast, react-idle-timer, dayjs, bcryptjs, lovefield, lucide-react.
 
 **Source structure:**
 - `src/pages/` — Page components, one per route. `PatientDetailPage.tsx` is the most complex (charts + tabulated data + stats).
